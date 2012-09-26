@@ -1,7 +1,5 @@
 ## Create nodes
 
-Create nodes in Neo4j as follows:
-
 ```ruby
 @neo.create_node                                           # Create an empty node
 @neo.create_node("age" => 31, "name" => "Max")             # Create a node with some properties
