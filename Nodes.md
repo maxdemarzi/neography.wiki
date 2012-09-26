@@ -19,9 +19,22 @@ nodes = @neo.create_node_nodes_threaded([{"age" => 31, "name" => "Max"},
 
 ## Get nodes
 
+Get single nodes:
 ```ruby
 @neo.get_root                                              # Get the root node
 @neo.get_node(node2)                                       # Get a node and its properties
+```
+
+Get multiple nodes:
+```ruby
+nodes = @neo.get_nodes([17,86,397,33])                                    # Get four nodes by their id
+```
+
+And also:
+```ruby
+one_set_nodes = @neo.create_nodes(3)
+another_node = @neo.create_node("age" => 31, "name" => "Max")
+nodes = @neo.get_nodes([one_set_nodes, another_node])                     # Get four nodes
 ```
 
 ## Delete nodes
