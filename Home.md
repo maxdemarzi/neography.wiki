@@ -5,3 +5,4 @@ Here you will find example projects and see some of the great things you can do 
 ## Table of contents
 
 * [project dependencies](https://github.com/maxdemarzi/neography/wiki/Dependencies)
+* [Rake tasks](https://github.com/maxdemarzi/neography/wiki/Rake-tasks)
