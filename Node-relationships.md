@@ -1,4 +1,4 @@
-## Creating:
+## Creation:
 
 ```ruby
 @neo.create_relationship("friends", node1, node2)          # Create a relationship between node1 and node2
@@ -6,7 +6,7 @@
                         "friends", new_node1, new_node2)   # this needs an existing index
 ```
 
-## Getting:
+## Retrieval:
 
 ```ruby
 @neo.get_node_relationships(node1)                         # Get all relationships
