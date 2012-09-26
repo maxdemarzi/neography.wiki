@@ -24,7 +24,7 @@ Here you will find example projects and see some of the great things you can do 
   * [Node properties](https://github.com/maxdemarzi/neography/wiki/Phase-2-Node-properties) - Add, get and remove node properties.
   * [Node relationships](https://github.com/maxdemarzi/neography/wiki/Phase-2-Node-relationships) - Create and retrieve node relationships.
   * [Node paths](https://github.com/maxdemarzi/neography/wiki/Phase-2-Node-paths) - Gets paths between nodes.
-
+* [Examples](https://github.com/maxdemarzi/neography/wiki/Examples)
 
 ## Neo4j documentation links:
 
