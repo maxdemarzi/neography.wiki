@@ -4,6 +4,8 @@
 @neo.set_node_properties(node1, {"weight" => 200})         # Set a node's properties
 ```
 
+Resetting will remove all existing properties, setting will update or add properties.
+
 ## Getting
 ```ruby
 @neo.get_node_properties(node1)                            # Get just the node properties
