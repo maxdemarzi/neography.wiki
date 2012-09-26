@@ -26,7 +26,7 @@ Here you will find example projects and see some of the great things you can do 
   * [Node paths](https://github.com/maxdemarzi/neography/wiki/Phase-2-Node-paths) - Gets paths between nodes.
 * [Example](https://github.com/maxdemarzi/neography/wiki/Examples) code and projects
 * [Testing](https://github.com/maxdemarzi/neography/wiki/Testing)
-* [To-do](https://github.com/maxdemarzi/neography/To-do)
+* [To-do](https://github.com/maxdemarzi/neography/wiki.To-do)
 
 ## Neo4j documentation links:
 
