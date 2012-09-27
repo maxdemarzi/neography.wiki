@@ -30,7 +30,10 @@ Here you will find example projects and see some of the great things you can do 
 
 ## Neo4j documentation links:
 
-See Neo4j API for:
+* [All documentation](http://docs.neo4j.org/)
+* [REST API](http://docs.neo4j.org/chunked/milestone/rest-api.html)
+
+See Neo4j Java API for:
 
 * [Order](http://components.neo4j.org/neo4j-examples/1.2.M04/apidocs/org/neo4j/graphdb/Traverser.Order.html)
 * [Uniqueness](http://components.neo4j.org/neo4j-examples/1.2.M04/apidocs/org/neo4j/kernel/Uniqueness.html)
