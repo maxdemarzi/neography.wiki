@@ -22,7 +22,7 @@ begin
   # Neography code, for example:
   @neo.get_node(42) # non-existent node id
 
-rescue err => Neography::NeographyError
+rescue Neography::NeographyError => err
   puts err.message     # Neo4j error message
   puts err.code        # HTTP error code
   puts err.stacktrace  # Neo4j Java stacktrace
