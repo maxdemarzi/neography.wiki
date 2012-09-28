@@ -16,6 +16,12 @@ All of these errors inherit from `Neography::NeographyError`, rescue them all as
 
 ```ruby
 begin
+
+  @neo = Neography::Rest.new
+
+  # Neography code, for example:
+  @neo.get_node(42) # non-existent node id
+
 rescue err => Neography::NeographyError
   puts err.message     # Neo4j error message
   puts err.code        # HTTP error code
