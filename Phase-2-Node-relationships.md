@@ -16,8 +16,11 @@ new_rel.other_node(n2)                                               # Get the o
 ```
 
 ## Attributes
+
+Get the attributes of the relationship as an array of symbols.
+
 ```ruby
-new_rel.attributes                                                   # Get the attributes of the relationship as an array
+new_rel.attributes # => [ :attribute1, :attribute2 ]
 ```
 
 ## Retrieval and deletion
