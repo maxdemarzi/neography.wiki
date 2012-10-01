@@ -1,5 +1,6 @@
 ## Creation
 ```ruby
+n1 = Neography::Node.create
 n2 = Neography::Node.create
 new_rel = Neography::Relationship.create(:family, n1, n2)            # Create a relationship from my_node to node2
 ```
