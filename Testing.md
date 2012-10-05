@@ -11,10 +11,12 @@ elsif Rails.env.test?
 end
 ```
 
-Use Cypher to drop all nodes from the database:
+Use Cypher to drop all nodes* and relationships from the database:
 
 ```ruby
 config.before(:each) do
   @neo.execute_query("START n0=node(0),nx=node(*) MATCH n0-[r0?]-(),nx-[rx?]-() WHERE nx <> n0 DELETE r0,r1,nx")
 end
 ```
+
+* All nodes except node 0
