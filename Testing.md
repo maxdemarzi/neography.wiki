@@ -11,12 +11,10 @@ elsif Rails.env.test?
 end
 ```
 
-Install the test-delete-db-extension plugin, as mentioned in the neo4j.org docs, if you want to use
-the Rest clean_database method to empty your database between tests. In Rspec, for example,
-put this in your spec_helper.rb:
+Use Cypher to drop all nodes from the database:
 
 ```ruby
 config.before(:each) do
-  @neo.clean_database("yes_i_really_want_to_clean_the_database")
+  @neo.execute_query("START n0=node(0),nx=node(*) MATCH n0-[r0?]-(),nx-[rx?]-() WHERE nx <> n0 DELETE r0,r1,nx")
 end
 ```
