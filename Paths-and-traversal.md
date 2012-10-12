@@ -26,4 +26,6 @@ nodes = @neo.traverse(node1,                                              # the 
 
 "depth" is a short-hand way of specifying a prune evaluator which prunes after a certain depth.
 
+Traversal algorithms can be found in [NodePath module](https://github.com/maxdemarzi/neography/blob/master/lib/neography/node_path.rb), `relationships` are of the format `{"type" => relationship_name, "direction" => "in"}` where possible directions are `in`, `out` and `all`.
+
 If not specified a depth of 1 is used and if a "prune evaluator" is specified instead of a depth, no depth limit is set.
