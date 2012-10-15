@@ -9,7 +9,7 @@ Add rake task to run server attached:
     end
 
 Then
-    #Procfile
+    # Procfile
     neo4j:      bundle exec rake neo4j:console
 
 And it works!
