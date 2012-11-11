@@ -14,7 +14,7 @@
 @neo.add_node_to_index(index, key, value, node1)           # adds a node to the index with the given key/value pair
 ```
 
-## Remove node to index
+## Remove node from index
 ```ruby
 @neo.remove_node_from_index(index, key, value, node1)      # removes a node from the index with the given key/value pair
 @neo.remove_node_from_index(index, key, node1)             # removes a node from the index with the given key
