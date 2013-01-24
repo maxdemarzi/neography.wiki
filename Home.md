@@ -20,9 +20,9 @@ Here you will find example projects and see some of the great things you can do 
   * [Paths and traversal](https://github.com/maxdemarzi/neography/wiki/Paths-and-traversal) - Paths between nodes and path traversal.
   * [Batch](https://github.com/maxdemarzi/neography/wiki/Batch) - Execute multiple calls at once.
 * *Phase 2* documentation:
-  * [Nodes](https://github.com/maxdemarzi/neography/wiki/Phase-2-Nodes) - Create, load and delete nodes.
+  * [Nodes](https://github.com/maxdemarzi/neography/wiki/Phase-2-Nodes) - Create, load, find and delete nodes.
   * [Node properties](https://github.com/maxdemarzi/neography/wiki/Phase-2-Node-properties) - Add, get and remove node properties.
-  * [Node relationships](https://github.com/maxdemarzi/neography/wiki/Phase-2-Node-relationships) - Create and retrieve node relationships.
+  * [Node relationships](https://github.com/maxdemarzi/neography/wiki/Phase-2-Node-relationships) - Create, load, find and retrieve node relationships.
   * [Node paths](https://github.com/maxdemarzi/neography/wiki/Phase-2-Node-paths) - Gets paths between nodes.
 * [Examples](https://github.com/maxdemarzi/neography/wiki/Examples), code and projects
 * [Testing](https://github.com/maxdemarzi/neography/wiki/Testing)
