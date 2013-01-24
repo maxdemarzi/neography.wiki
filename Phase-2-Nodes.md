@@ -20,6 +20,12 @@ Neography::Node.load("http://localhost:7474/db/data/node/2")         # Get a nod
 Neography::Node.load(5, @neo2)                                       # Get a node on the server defined in @neo2
 ```
 
+## Finding
+```ruby
+Neography::Node.find(index, key, value)                              # advanced query of the node index with the given key/value pair
+Neography::Node.find(index, query)                                   # advanced query of the node index with the given query
+```
+
 ## Deletion and existence
 ```ruby
 n1 = Node.create
