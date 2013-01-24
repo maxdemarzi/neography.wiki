@@ -29,6 +29,12 @@ existing_rel = Neography::Relationship.load(12)                      # Get an ex
 existing_rel.del                                                     # Delete a relationship
 ```
 
+## Finding
+```ruby
+Neography::Relationship.find(index, key, value)                      # advanced query of the relationship index with the given key/value pair
+Neography::Relationship.find(index, query)                           # advanced query of the relationship index with the given query
+```
+
 ## Creation on nodes
 ```ruby
 Neography::Relationship.create(:friends, n1, n2)
