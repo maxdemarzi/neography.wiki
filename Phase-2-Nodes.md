@@ -9,6 +9,13 @@ Neography::Node.create("age" => 31, "name" => "Max")                 # Create a 
 Neography::Node.create({"age" => 31, "name" => "Max"}, @neo2)        # Create a node on the server defined in @neo2
 ```
 
+## Indexing
+
+```ruby
+new_node = Neography::Node.create("name" => "sun")                   # Create a node with "name" property
+new_node.add_to_index("node_test_index", "name", "sun")              # Index node on property "name"
+```
+
 ## Loading
 ```ruby
 Neography::Node.load(5)                                              # Get a node and its properties by id
