@@ -14,7 +14,7 @@ end
 Use Cypher to drop all nodes* and relationships from the database:
 
 ```ruby
-config.before(:each) do
+config.around(:each) do
   @neo.execute_query("START n0=node(0),nx=node(*) MATCH n0-[r0?]-(),nx-[rx?]-() WHERE nx <> n0 DELETE r0,rx,nx")
 end
 ```
