@@ -8,6 +8,7 @@ Here you will find example projects and see some of the great things you can do 
 * [Rake tasks](https://github.com/maxdemarzi/neography/wiki/Rake-tasks)
 * [Configuration and initialization](https://github.com/maxdemarzi/neography/wiki/Configuration-and-initialization)
 * API documentation:
+  * [Schema Indexes](https://github.com/maxdemarzi/neography/wiki/Schema-indexes) - Create, get and delete schema indexes (Neo4j 2.0 feature).
   * [Nodes](https://github.com/maxdemarzi/neography/wiki/Nodes) - Create, get and delete nodes.
   * [Node properties](https://github.com/maxdemarzi/neography/wiki/Node-properties) - Set, get and remove node properties.
   * [Node relationships](https://github.com/maxdemarzi/neography/wiki/Node-relationships) - Create and get relationships between nodes.
