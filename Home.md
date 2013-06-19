@@ -9,7 +9,7 @@ Here you will find example projects and see some of the great things you can do 
 * [Configuration and initialization](https://github.com/maxdemarzi/neography/wiki/Configuration-and-initialization)
 * API documentation:
 * Neo4j 2.0
-  * [Schema Indexes](https://github.com/maxdemarzi/neography/wiki/Schema-indexes) - Create, get and delete schema indexes ().
+  * [Schema Indexes](https://github.com/maxdemarzi/neography/wiki/Schema-indexes) - Create, get and delete schema indexes.
   * [Node labels](https://github.com/maxdemarzi/neography/wiki/Node-labels) - Create, get and delete node labels.
   * [Transactions](https://github.com/maxdemarzi/neography/wiki/Transactions) - Begin, add to, commit, rollback transactions.
 
