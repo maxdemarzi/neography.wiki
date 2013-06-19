@@ -24,6 +24,9 @@ Add to a transaction:
 Commit to a transaction:
 ```ruby
 @neo.commit_transaction(tx)                                 # Commit a transaction
+@neo.commit_transaction("start n=node(0) return n")         # Start and Commit a transaction
+@neo.commit_transaction(["start n=node({id}) return n",     # Start and Commit a transaction
+                         :id => 0}])                        # with a parameter
 @neo.commit_transaction(tx, "start n=node(0) return n")     # Commit a transaction with a new statement
 @neo.commit_transaction(tx, ["start n=node({id}) return n", # Add a statement to a transaction with 
                             {:id => 0}])                    # parameters 
@@ -33,3 +36,7 @@ Commit to a transaction:
                             {:id => 1}])                    # parameters 
 
 ```
+
+Rollback a transaction:
+```ruby
+@neo.rollback_transaction(tx)                               # Commit a transaction
