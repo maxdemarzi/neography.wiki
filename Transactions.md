@@ -21,7 +21,7 @@ Add to a transaction:
 
 ```
 
-Commit to a transaction:
+Commit a transaction:
 ```ruby
 @neo.commit_transaction(tx)                                 # Commit a transaction
 @neo.commit_transaction("start n=node(0) return n")         # Start and Commit a transaction
