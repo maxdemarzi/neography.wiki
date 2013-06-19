@@ -39,5 +39,5 @@ Commit to a transaction:
 
 Rollback a transaction:
 ```ruby
-@neo.rollback_transaction(tx)                               # Commit a transaction
+@neo.rollback_transaction(tx)                               # Rollback a transaction
 ```
