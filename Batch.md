@@ -4,6 +4,8 @@
            [:create_node, {"name" => "Marc"}]                            # Creates two nodes in a batch
 @neo.batch [:set_node_property, node1, {"name" => "Tom"}],
            [:set_node_property, node2, {"name" => "Jerry"}]              # Sets the property of two nodes
+@neo.batch [:reset_node_properties, node,
+            {"name" => "Marc", "weight" => 250}]                         # Reset multiple node properties
 @neo.batch [:create_unique_node, index_name, key, value,
              {"age" => 33, "name" => "Max"}]                             # Creates a unique node
 @neo.batch [:get_node_relationships, node1, "out",
@@ -16,6 +18,8 @@
              node1, node3, {:since => "college"}]                        # Creates two relationships in a batch
 @neo.batch [:create_unique_relationship, index_name,
              key, value, "friends", node1, node2]                        # Creates a unique relationship
+@neo.batch [:reset_relationship_properties, rel, 
+            {"since" => "college", "dated" => "yes"}]                    # Reset multiple relationship properties
 @neo.batch [:get_node_index, index_name, key, value]                     # Get node index
 @neo.batch [:get_relationship_index, index_name, key, value]             # Get relationship index
 
