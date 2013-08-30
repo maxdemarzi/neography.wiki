@@ -29,3 +29,8 @@
 @neo.get_relationship_auto_index(key, value)               # exact query of the relationship auto index with the given key/value pair
 @neo.find_relationship_auto_index(query)                   # advanced query of the relationship auto index with the given query
 ```
+
+## Drop a relationship index
+```ruby
+@neo.drop_relationship_index(index)                         # drop a relationship index
+```
