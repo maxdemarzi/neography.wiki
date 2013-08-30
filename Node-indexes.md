@@ -29,3 +29,8 @@
 @neo.get_node_auto_index(key, value)                       # exact query of the node auto index with the given key/value pair
 @neo.find_node_auto_index(query)                           # advanced query of the node auto index with the given query
 ```
+
+## Drop a node index
+```ruby
+@neo.drop_node_index(index)                                # drop a node index
+```
