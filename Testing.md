@@ -1,5 +1,5 @@
 To run testing locally you will need to have two instances of the server running. There is some
-good advice on how to set up the a second instance on the
+good advice on how to set up a second instance on the
 [neo4j site](http://docs.neo4j.org/chunked/stable/server-installation.html#_multiple_server_instances_on_one_machine).
 Connect to the second instance in your testing environment, for example:
 
