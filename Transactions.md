@@ -6,6 +6,7 @@ Begin a transaction:
 
 Keep a transaction alive:
 ```ruby
+tx = @neo.begin_transaction
 @neo.keep_transaction(tx)                                  # Keep a transaction alive (extend timeout)
 ```
 
@@ -14,10 +15,10 @@ Add to a transaction:
 @neo.in_transaction(tx, "start n=node(0) return n")        # Add a statement to a transaction
 @neo.in_transaction(tx, ["start n=node({id}) return n",    # Add a statement to a transaction with 
                          {:id => 0}])                      # parameters 
-@neo.in_transaction(tx, ["start n=node({id}) return n",    # Add a statement to a transaction with 
-                         {:id => 0},
-                         "start n=node({id}) return n",    # Add statements to a transaction with 
-                         {:id => 1}])                      # parameters 
+@neo.in_transaction(tx, ["start n=node({id}) return n",    # Add statements to a transaction with 
+                         {:id => 0},                       # parameters
+                         "start n=node({id}) return n",     
+                         {:id => 1}])                       
 
 ```
 
@@ -28,12 +29,12 @@ Commit a transaction:
 @neo.commit_transaction(["start n=node({id}) return n",     # Start and Commit a transaction
                          :id => 0}])                        # with a parameter
 @neo.commit_transaction(tx, "start n=node(0) return n")     # Commit a transaction with a new statement
-@neo.commit_transaction(tx, ["start n=node({id}) return n", # Add a statement to a transaction with 
-                            {:id => 0}])                    # parameters 
-@neo.commit_transaction(tx, ["start n=node({id}) return n", # Commit a statement to a transaction with 
-                            {:id => 0},
-                            "start n=node({id}) return n",  # Commit statements to a transaction with 
-                            {:id => 1}])                    # parameters 
+@neo.commit_transaction(tx, ["start n=node({id}) return n", # Commit a transaction with a new statement 
+                            {:id => 0}])                    # with parameters 
+@neo.commit_transaction(tx, ["start n=node({id}) return n", # Commit a transaction with new statements  
+                            {:id => 0},                     # with parameters
+                            "start n=node({id}) return n",  
+                            {:id => 1}])                     
 
 ```
 
