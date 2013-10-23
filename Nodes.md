@@ -11,10 +11,10 @@ Create multiple nodes at once:
 ```ruby
 nodes = @neo.create_nodes(5)                                              # Create 5 empty nodes
 nodes = @neo.create_nodes_threaded(5)                                     # Create 5 empty nodes using threads
-nodes = @neo.create_node_nodes([{"age" => 31, "name" => "Max"},
-                                {"age" => 24, "name" => "Alex"})          # Create two nodes with properties
-nodes = @neo.create_node_nodes_threaded([{"age" => 31, "name" => "Max"},
-                                         {"age" => 24, "name" => "Alex"}) # Create two nodes with properties threaded
+nodes = @neo.create_nodes([{"age" => 31, "name" => "Max"},
+                           {"age" => 24, "name" => "Alex"}])              # Create two nodes with properties
+nodes = @neo.create_nodes_threaded([{"age" => 31, "name" => "Max"},
+                                    {"age" => 24, "name" => "Alex"}])     # Create two nodes with properties threaded
 ```
 
 ## Get nodes
