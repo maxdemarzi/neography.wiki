@@ -8,7 +8,7 @@
             {"name" => "Marc", "weight" => 250}]                         # Reset multiple node properties
 @neo.batch [:create_unique_node, index_name, key, value,
              {"age" => 33, "name" => "Max"}]                             # Creates a unique node
-@neo.batch [:get_node_relationships, node1, "out",
+@neo.batch [:get_node_relationships, node1, "out"],
            [:get_node_relationships, node2, "out"]                       # Get node relationships in a batch
 @neo.batch [:get_relationship, rel1],
            [:get_relationship, rel2]                                     # Gets two relationships in a batch
