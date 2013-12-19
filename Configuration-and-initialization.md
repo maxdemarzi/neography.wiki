@@ -1,7 +1,7 @@
 ## Configuration
 
 Configure Neography as follows:
-Create a file /initializers/neography.rb with the following content:
+Create a file `/initializers/neography.rb` with the following content:
 
 ```ruby
 # these are the default values:
