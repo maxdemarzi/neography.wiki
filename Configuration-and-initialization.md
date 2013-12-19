@@ -1,7 +1,6 @@
 ## Configuration
 
-Configure Neography as follows:
-Create a file `/initializers/neography.rb` with the following content:
+To configure Neography within your Rails application, create the file `/config/initializers/neography.rb` and paste in the following content:
 
 ```ruby
 # these are the default values:
