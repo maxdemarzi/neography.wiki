@@ -46,7 +46,7 @@ Rollback a transaction:
 Get multiple representations of data from a transaction:
 ```ruby
 @neo.in_transaction(tx, ["start n=node({id}) return n",    # Add a statement to a transaction with 
-                         {:id => 0}, [:graph,:rest,:row])  # parameters and multiple representations
+                         {:id => 0}, [:graph,:rest,:row]])  # parameters and multiple representations
 
 ```
 The default is [:row] which is a very sparse representation.  See [http://docs.neo4j.org/chunked/milestone/rest-api-transactional.html#rest-api-return-results-in-graph-format](http://docs.neo4j.org/chunked/milestone/rest-api-transactional.html#rest-api-return-results-in-graph-format) for more details.
