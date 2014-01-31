@@ -1,5 +1,3 @@
-## Unmanaged Extensions
-
 You can call your Neo4j Unmanaged Extensions directly from Neography.
 
 ```ruby
