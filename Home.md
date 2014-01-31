@@ -26,6 +26,7 @@ Here you will find example projects and see some of the great things you can do 
   * [Scripts and queries](https://github.com/maxdemarzi/neography/wiki/Scripts-and-queries) - Run Gremlin scripts and Cypher queries.
   * [Paths and traversal](https://github.com/maxdemarzi/neography/wiki/Paths-and-traversal) - Paths between nodes and path traversal.
   * [Batch](https://github.com/maxdemarzi/neography/wiki/Batch) - Execute multiple calls at once.
+  * [Unmanaged Extensions](https://github.com/maxdemarzi/neography/wiki/Unmanaged-Extensions) - Call Unmanaged Extensions directly.
 * *Phase 2* documentation:
   * [Nodes](https://github.com/maxdemarzi/neography/wiki/Phase-2-Nodes) - Create, load, find and delete nodes.
   * [Node properties](https://github.com/maxdemarzi/neography/wiki/Phase-2-Node-properties) - Add, get and remove node properties.
