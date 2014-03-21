@@ -18,10 +18,13 @@ new_node.add_to_index("node_test_index", "name", "sun")              # Index nod
 
 ## Loading
 ```ruby
-Neography::Node.load(5)                                              # Get a node and its properties by id
-Neography::Node.load(existing_node)                                  # Get a node and its properties by Node
-Neography::Node.load("http://localhost:7474/db/data/node/2")         # Get a node and its properties by String
+@neo = Neography::Rest.new
+Neography::Node.load(5, @neo)                                        # Get a node and its properties by id
+Neography::Node.load(existing_node, @neo)                            # Get a node and its properties by Node
+Neography::Node.load("http://localhost:7474/db/data/node/2", @neo)   # Get a node and its properties by String
 ```
+
+If you don't pass the rest client, it will create a new one, so make sure pass it in if you are loading lots of nodes.
 
 ```ruby
 Neography::Node.load(5, @neo2)                                       # Get a node on the server defined in @neo2
