@@ -22,7 +22,7 @@ nodes = @neo.create_nodes_threaded([{"age" => 31, "name" => "Max"},
 Get single nodes:
 ```ruby
 @neo.get_root                                              # Get the root node
-@neo.get_node(node2)                                       # Get a node and its properties
+@neo.get_node(123)                                       # Get a node and its properties
 ```
 
 Get multiple nodes:
