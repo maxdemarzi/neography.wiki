@@ -26,3 +26,9 @@ List nodes that have a label:
 @neo.get_nodes_labeled("Actor")                             # Get all the nodes labeled "Actor" in the graph
 @neo.find_nodes_labeled("Actor", {:name => "Tom Hanks"})  # Find all the "Actors" named "Tom Hanks" in the graph
 ```
+
+Get the labels of one node:
+```ruby
+@neo.get_node_labels(id)                                    # Get all the labels of a node
+graph
+```
