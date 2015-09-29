@@ -22,7 +22,7 @@
             {"since" => "college", "dated" => "yes"}]                    # Reset multiple relationship properties
 @neo.batch [:get_node_index, index_name, key, value]                     # Get node index
 @neo.batch [:get_relationship_index, index_name, key, value]             # Get relationship index
-@neo.batch [:add_label, node, "labe"]                                    # Get node index
+@neo.batch [:add_label, node, "label"]                                    # Get node index
 
 @neo.batch *[[:create_node, {"name" => "Max"}],
              [:create_node, {"name" => "Marc"}]]                         # Use the Splat (*) with Arrays of Arrays
